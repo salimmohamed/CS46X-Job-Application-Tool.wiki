@@ -1,4 +1,4 @@
-# Wiki Page 1: Project Overview & Goals
+# Project Overview & Goals
 **Last Updated:** 2025-12-01
 
 ### **Problem Statement**
