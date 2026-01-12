@@ -1,5 +1,5 @@
 # Project Overview & Goals
-**Last Updated:** 2025-12-01
+**Last Updated:** 01-11-2026
 
 ### **Problem Statement**
 The digital recruitment landscape (LinkedIn, Indeed, Workday) has created a volume crisis. While employers use AI to screen candidates, jobseekers are stuck in a cycle of repetitive manual data entry, often submitting 20–30 applications per search. Existing automation tools are frequently unreliable or lack the nuance required for complex job forms.
