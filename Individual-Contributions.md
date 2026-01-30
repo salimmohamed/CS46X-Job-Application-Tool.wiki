@@ -30,7 +30,7 @@
 The agent testing framework provides a way to test our job application automation agent against mock forms in a controlled environment. Instead of testing against live job sites (which can change and have rate limits), we can host realistic replicas locally.
 
 
-**Form Template System **
+**Form Template System**
 
 Defines the structure of mock job application forms using Python dataclasses. Each template specifies pages, fields, field types (text, dropdown, radio, checkbox, file upload), and available options. Templates are saved as JSON files for easy editing and version control.
 
