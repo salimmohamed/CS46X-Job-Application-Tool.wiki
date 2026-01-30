@@ -25,7 +25,25 @@
 
 ### Sprint 1 (Winter 2026)
 
-*Add your contributions here*
+**Agent Testing Framework**
+
+The agent testing framework provides a way to test our job application automation agent against mock forms in a controlled environment. Instead of testing against live job sites (which can change and have rate limits), we can host realistic replicas locally.
+
+
+**Form Template System **
+
+Defines the structure of mock job application forms using Python dataclasses. Each template specifies pages, fields, field types (text, dropdown, radio, checkbox, file upload), and available options. Templates are saved as JSON files for easy editing and version control.
+
+**Form Server**
+A FastAPI web server that renders templates as interactive HTML forms. Supports multi-page forms with navigation, session management, and field validation.
+
+**Interaction Tracker**
+
+Captures everything the agent does during a test run: which fields were filled, what values were entered, which buttons were clicked, timing data, and any errors. Exports results as JSON for analysis.
+
+**Test Runner**
+Orchestrates test sessions. Loads a template, starts the server, runs the agent against it, and collects metrics on success rate, completion percentage, and field accuracy.
+
 
 ### Fall 2025
 
