@@ -8,12 +8,4 @@ Welcome to the **Job Hunting AI Web Tool** Wiki. This project focuses on solving
 1. **[[Project Overview & Goals]]**
 2. **[[Team Standards for Development]]**
 3. **[[System Design]]**
-
----
-
-### Individual Contributions
-
-- **[[Salim Mohamed]]**
-- **[[Gareth Starratt]]**
-- **[[Jessica Foley]]**
-- **[[Zachary Jones]]**
+4. **[[Individual Contributions]]**
