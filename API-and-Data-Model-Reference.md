@@ -1,7 +1,6 @@
-### **/upload**
+## API References
 
-## API Reference
-
+###**/upload**
 Method: POST\
 Input Type: multipart/form-data\
 Description: Receives raw PDF/Docx resume. Saves file to backend for Selenium access.
