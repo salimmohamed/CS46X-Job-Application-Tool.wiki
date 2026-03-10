@@ -7,17 +7,24 @@
 ### Sprint 1 (Winter 2026)
 
 #### Chrome Extension Profile Editor UI
-- built popup ui scaffold with react components for profile editor
-- created collapsible profile section cards with completion tracking
-- added chrome storage hook with localstorage fallback for development
-- implemented tab navigation for profile, matches, and saved views
-- styled with dark theme to match main app
+Built the popup UI scaffold with React and TypeScript components for the profile editor. Created reusable collapsible ProfileSectionCard components with field completion tracking. Implemented a custom useProfileStorage hook that uses Chrome's storage API in production and falls back to localStorage for development. Added tab navigation for profile, matches, and saved views. Styled with a dark theme to match the main app.
 
-**PR:** https://github.com/salimmohamed/CS46X-Job-Application-Tool/pull/new/salim/profile-editor-ui
+#### Chrome Extension Profile Storage Bridge
+Added a storage bridge so that profile data saved through the web app is synced to Chrome's local storage, allowing the extension popup to display user data after resume upload.
+
+#### Code Integration
+Reviewed and merged pull requests throughout the term, resolving merge conflicts across the frontend and backend.
 
 ### Fall 2025
-- aes256 encryption service for profile data
-- github repo and kanban board setup
+
+#### Encryption Service
+Built an AES-256-GCM encryption service for securing user profile data at rest. Handles key generation, encryption, decryption, and key persistence across sessions. Wrote 16 test cases covering roundtrip encryption, Unicode support, large text fields, key management, and security validation.
+
+#### Backend Restructuring
+Reorganized the backend directory structure and integrated the encryption service into the Docker configuration.
+
+#### Project Setup
+Created the initial project README and set up the GitHub repository and Kanban board.
 
 ---
 
