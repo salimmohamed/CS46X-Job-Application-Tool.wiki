@@ -5,11 +5,15 @@ Welcome to the **Job Hunting AI Web Tool** Wiki. This project focuses on solving
 
 ### Project Documentation
 
+Link to User Guide: https://docs.google.com/document/d/1k-9UlrHU9WcZ71kPhPr9A9Kpg1mqcaJoGwN1aFx2ffM/edit?tab=t.0
+
 1. **[[Project Overview & Goals]]**
 2. **[[Team Standards for Development]]**
-3. **[[System Design]]**
-4. **[[Individual Contributions]]**
+3. **[[Architecture and Technologies]](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Architecture-and-Technologies)**
+4. **[[Team Roles and Contributions]](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Team-Roles-and-Contributions)**
 5. **[API and Data Model Reference](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/API-and-Data-Model-Reference)**
-6. 
+6. **[Future Work (https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Future-Work)**
+7. **[Known Issues and Technical Debt](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Known-Issues-and-Technical-Debt)**
+8. **[Setup and Deploment](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Setup-and-Deployment)**
 
 
