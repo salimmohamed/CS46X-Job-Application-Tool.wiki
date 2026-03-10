@@ -1,8 +1,8 @@
-#API Model And Data Reference
-
 ### **/**
-Method: GET
+Method: GET> 
 Input Type: N/A
+***
+
 Description: Health check to verify server status.
 
 ### **/upload**
@@ -99,4 +99,3 @@ Applicant Data Model:
     "requires_visa_sponsorship": ""
   }
 }
-
