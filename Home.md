@@ -17,5 +17,5 @@ Link to User Guide: https://docs.google.com/document/d/1k-9UlrHU9WcZ71kPhPr9A9Kp
 8. **[Setup and Deploment](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Setup-and-Deployment)**
 9. **[Requirements & Scope](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Requirements-&-Scope)**
 10. **[Release Plan and Notes](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Release-Plan-&-Notes-(milestones-demos))**
-
+11. **[Decision Log and Notes](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Decision-Log-(short-design-notes))**
 
