@@ -1,11 +1,7 @@
-### **/**
-Method: GET\
-Input Type: N/A\
-***
-
-Description: Health check to verify server status.
-
 ### **/upload**
+
+## API Reference
+
 Method: POST\
 Input Type: multipart/form-data\
 Description: Receives raw PDF/Docx resume. Saves file to backend for Selenium access.
@@ -15,87 +11,17 @@ Method: POST\
 Input Type: application/json\
 Description: Receives the structured ProfileData object after user review. Triggers the Interaction Engine.
 
-Applicant Data Model:
-{
-  "applicant_info": {
-    "first_name": "",
-    "last_name": "",
-    "email": "",
-    "phone": "",
-    "address": "",
-    "city": "",
-    "state": "",
-    "zip_code": "",
-    "country": "",
-    "resume_path": "",
-    "cover_letter_path": "",
-    "linkedin_url": "",
-    "portfolio_url": "",
-    "years_of_experience": "",
-    "education_level": "",
-    "college_name": "",
-    "salary_expectation": "",
-    "work_experience": {
-      "job_1": {
-        "company_name": "",
-        "position": "",
-        "start_month": "",
-        "start_year": "",
-        "end_month": "",
-        "end_year": "",
-        "description": ""
-      },
-      "job_2": {
-        "company_name": "",
-        "position": "",
-        "start_month": "",
-        "start_year": "",
-        "end_month": "",
-        "end_year": "",
-        "description": ""
-      },
-      "job_3": {
-        "company_name": "",
-        "position": "",
-        "start_month": "",
-        "start_year": "",
-        "end_month": "",
-        "end_year": "",
-        "description": ""
-      }
-    },
-    "technical_experience": {
-      "skill_1": {
-        "skill_name": ""
-      },
-      "skill_2": {
-        "skill_name": ""
-      },
-      "skill_3": {
-        "skill_name": ""
-      },
-      "skill_4": {
-        "skill_name": ""
-      },
-      "skill_5": {
-        "skill_name": ""
-      }
-    },
-    "education": {
-      "start_month": "",
-      "start_year": "",
-      "end_month": "",
-      "end_year": ""
-    },
-    "willing_to_relocate": "",
-    "availability_date": "",
-    "work_authorization": "",
-    "gender": "",
-    "race_ethnicity": "",
-    "race": "",
-    "ethnicity": "",
-    "veteran_status": "",
-    "disability_status": "",
-    "requires_visa_sponsorship": ""
-  }
-}
+### **/**
+Method: GET\
+Input Type: N/A\
+Description: Health check to verify server status.
+
+## Data Models
+
+Work_experience: Nested object of jobs (Company, Role, Dates, Description).\
+
+Technical experience: Nested object of specific user-defined skills.\
+
+Education: List of education history. \
+
+General applicant data: other applicant data not grouped in the above categories, like country, first name, profile url, linkedin url, etc.
