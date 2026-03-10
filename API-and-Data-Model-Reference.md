@@ -1,21 +1,21 @@
 #API Model And Data Reference
 
-## /
-### Method: GET
-### Input Type: N/A
-### Description: Health check to verify server status.
+**/**
+Method: GET
+Input Type: N/A
+Description: Health check to verify server status.
 
-## /upload
-### Method: POST
-### Input Type: multipart/form-data
-### Description: Receives raw PDF/Docx resume. Saves file to backend for Selenium access.
+**/upload**
+Method: POST
+Input Type: multipart/form-data
+Description: Receives raw PDF/Docx resume. Saves file to backend for Selenium access.
 
-## /profile
-### Method: POST
-### Input Type: application/json
-### Description: Receives the structured ProfileData object after user review. Triggers the Interaction Engine.
+**/profile**
+Method: POST
+Input Type: application/json
+Description: Receives the structured ProfileData object after user review. Triggers the Interaction Engine.
 
-## Applicant Data Model:
+Applicant Data Model:
 {
   "applicant_info": {
     "first_name": "",
