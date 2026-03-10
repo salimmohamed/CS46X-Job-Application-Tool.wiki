@@ -75,8 +75,14 @@ Initially created the LLM Mapping service, which Gareth improved. It takes the r
 
 ### Sprint 1 (Winter 2026)
 
-*Add your contributions here*
+**Candidate Details Input Form**
+Built the form that displays parsed resume data across all profile sections. Implements automatic unknown field detection, empty fields are highlighted in yellow so the user can see what needs manual input. Handles deeply nested data structures (work experience, skills, education) to detect missing values at every level.
+
+**Chrome Extension Background Service Worker**
+Central hub of the Chrome extension that manages state and communication between the popup UI, content scripts, and persistent storage. Built around Manifest V3 constraints — all state persists through chrome.storage since Chrome can terminate the worker at any time. Uses a message-passing pattern where actions are routed through a switch handler, acting as a mini API server inside the browser.
 
 ### Fall 2025
 
-*Add your contributions here*
+- Initialized the Vite/React project template as the foundation for the frontend application
+- Built the initial landing/upload page with resume upload and cancel functionality
+- Created the API resume service to send uploaded files to the backend
