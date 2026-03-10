@@ -9,4 +9,6 @@ Welcome to the **Job Hunting AI Web Tool** Wiki. This project focuses on solving
 2. **[[Team Standards for Development]]**
 3. **[[System Design]]**
 4. **[[Individual Contributions]]**
+5. [API and Data Model Reference](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/API-and-Data-Model-Reference)
+
 
