@@ -1,4 +1,4 @@
-**Technical Requirements Document:\**
+## Technical Requirements Document:
 https://docs.google.com/document/d/1zaKujZ8g4W1fEHFlVQzSSYzSCglJO5I-F1bcKyKdWwY/edit?usp=sharing \
 
 ## User Stories
