@@ -46,10 +46,6 @@ Assisted Jessica with her Testing Webdriver. It uses the Interaction Engine from
 **LLM Field Mapping Service**
 Takes the page structure and applicant data and fills the form. For each field, decides the value (use the LLM in bulk for unclear fields, and simple rules for things like name, email, address). Uses Selenium to type in inputs, choose dropdown and radio options, set checkboxes, and upload files.
 
-### Fall 2025
-
-*Add your contributions here*
-
 ---
 
 ## Jessica Foley
@@ -64,10 +60,6 @@ Made the initial draft of the Testing Selenium Webdriver, which Gareth improved 
 
 **LLM Mapping Service**
 Initially created the LLM Mapping service, which Gareth improved. It takes the results from the Page Analysis service, and then first uses Heuristics, and then AI for values the Heuristics couldn't map, and uses the Selenium Webdriver to fill the results into the job application. 
-
-### Fall 2025
-
-*Add your contributions here*
 
 ---
 
