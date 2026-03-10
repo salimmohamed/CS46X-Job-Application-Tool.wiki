@@ -4,7 +4,7 @@
 cd frontend\
 npm install\
 npm run dev
-3. The web application will opens at http://localhost:5173
+3. The web application will open at http://localhost:5173
 
 ## Backend Setup
 1. Navigate to the backend folder
