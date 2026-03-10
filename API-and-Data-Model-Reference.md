@@ -17,10 +17,10 @@ Description: Health check to verify server status.
 
 ## Data Models
 
-Work_experience: Nested object of jobs (Company, Role, Dates, Description).\
+Work_experience: Nested object of jobs (Company, Role, Dates, Description).
 
-Technical experience: Nested object of specific user-defined skills.\
+Technical experience: Nested object of specific user-defined skills.
 
-Education: List of education history. \
+Education: List of education history. 
 
 General applicant data: other applicant data not grouped in the above categories, like country, first name, profile url, linkedin url, etc.
