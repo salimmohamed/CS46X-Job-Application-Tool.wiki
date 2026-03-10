@@ -1,4 +1,4 @@
-# Individual Contributions
+# Team Roles and Contributions
 
 ---
 
