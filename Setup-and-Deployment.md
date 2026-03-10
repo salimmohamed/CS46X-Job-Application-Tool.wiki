@@ -17,3 +17,10 @@ cp .env.example .env
 5. Start the backend server:\
 Python -m uvicorn api.endpoints:app –port 8000
 6. You should see it running at http://localhost:8000 -leave this terminal open
+
+## Chrome Extension Setup
+1. Open Chrome and go to chrome://extensions
+2. Turn on Developer mode using the toggle in the top-right corner
+3. Click "Load unpacked" and select the extension folder from the project
+4. The extension will appear as "Job Application Tool" and begins running automatically
+
