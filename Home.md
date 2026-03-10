@@ -12,8 +12,10 @@ Link to User Guide: https://docs.google.com/document/d/1k-9UlrHU9WcZ71kPhPr9A9Kp
 3. **[Architecture and Technologies](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Architecture-and-Technologies)**
 4. **[Team Roles and Contributions](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Team-Roles-and-Contributions)**
 5. **[API and Data Model Reference](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/API-and-Data-Model-Reference)**
-6. **[Future Work](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Future-Work)**
+6. **[Handoff, Reflection, and Future Work](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Future-Work)**
 7. **[Known Issues and Technical Debt](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Known-Issues-and-Technical-Debt)**
 8. **[Setup and Deploment](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Setup-and-Deployment)**
+9. **[Requirements & Scope](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Requirements-&-Scope)**
+10. **[Release Plan and Notes](https://github.com/salimmohamed/CS46X-Job-Application-Tool/wiki/Release-Plan-&-Notes-(milestones-demos))**
 
 
