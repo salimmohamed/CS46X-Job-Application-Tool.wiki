@@ -15,7 +15,7 @@ pip install -r requirements.txt
 cp .env.example .env
 4. Open the .env file and replace “your_openai_api_key_here” with your own OpenAI API key
 5. Start the backend server:\
-Python -m uvicorn api.endpoints:app –port 8000
+Python -m uvicorn api.endpoints:app -- port 8000
 6. You should see it running at http://localhost:8000 -leave this terminal open
 
 ## Chrome Extension Setup
