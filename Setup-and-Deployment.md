@@ -11,7 +11,8 @@ npm run dev
 2. Install dependencies: \
 cd backend\
 pip install -r requirements.txt
-3. Create a configuration file by copying the .env.example file as such: cp .env.example .env
+3. Create a configuration file by copying the .env.example file as such:\
+cp .env.example .env
 4. Open the .env file and replace “your_openai_api_key_here” with your own OpenAI API key
 5. Start the backend server:\
 Python -m uvicorn api.endpoints:app –port 8000
