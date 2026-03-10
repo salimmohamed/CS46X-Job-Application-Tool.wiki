@@ -1,4 +1,4 @@
-## Future plans if time allows:\
+## Future plans if time allows:
 
 Optimize for Tokens: To keep LLM use cost low, continue refining the HTML cleaning logic before sending it to OpenAI; don't send the whole DOM if a fragment will do. \
 
