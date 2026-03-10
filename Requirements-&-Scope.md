@@ -1,5 +1,5 @@
 ## Technical Requirements Document:
-https://docs.google.com/document/d/1zaKujZ8g4W1fEHFlVQzSSYzSCglJO5I-F1bcKyKdWwY/edit?usp=sharing \
+https://docs.google.com/document/d/1zaKujZ8g4W1fEHFlVQzSSYzSCglJO5I-F1bcKyKdWwY/edit?usp=sharing 
 
 ## User Stories
 **User Story:** As a user, I want to be able to upload my resume in PDF form, so that I don’t need to manually fill everything in to save time.\
