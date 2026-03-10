@@ -1,4 +1,4 @@
-# System Design
+# Architecture and Technologies
 **Last Updated:** 01-11-2026
 
 ### **Architectural Big Picture**
