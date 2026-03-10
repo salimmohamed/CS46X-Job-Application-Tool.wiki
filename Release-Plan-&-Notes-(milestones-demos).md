@@ -1,4 +1,4 @@
-## Milestone 1: Alpha Release (Current) \
+## Milestone 1: Alpha Release (Current) 
 **What’s New: \**
 
 End-to-End Prototype: Functional pipeline from resume upload to live site autofill. \
